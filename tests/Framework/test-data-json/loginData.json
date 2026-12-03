@@ -1,0 +1,19 @@
+[{
+    "username" : "standard_user",
+    "password" : "secret_sauce", 
+    "result" : "pass"
+},
+{
+    "username" : "standard_user",
+    "password ": "Test" 
+    
+},
+{
+    "username" : "_user",
+    "password" : "secret_sauce" 
+},
+{
+    "username" : "_user",
+    "password" : "_sauce"
+}
+]

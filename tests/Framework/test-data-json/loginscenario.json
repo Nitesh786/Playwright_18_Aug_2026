@@ -1,0 +1,14 @@
+{"validlogin" :
+{
+    "username" : "standard_user",
+    "password" : "secret_sauce", 
+    "result" : "pass"
+},
+
+"Invalidlogin" :
+{
+    "username" : "_user",
+    "password" : "_sauce", 
+    "result" : "fail"
+}
+}

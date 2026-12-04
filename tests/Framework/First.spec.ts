@@ -10,7 +10,3 @@ test ('verify edso app contact us',async({page}) => {// Create a test 2 and rece
     await page.goto('https://www.edsolearn.com/contact-us')// Navigate to this url
 }); // Close the test
 
-//*********** TestCase 3
-test ('verify google',async({page}) => {// Create a test 3 and receive the browser page
-    await page.goto('https://www.google.com')// Navigate to this url
-}); // Close the test

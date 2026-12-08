@@ -24,3 +24,4 @@ await page.locator('#bmwcheck').click();// Click the BMW checkbox after the aler
 }
 alertpopup()
 //same code u can write for COnfirm alert button
+// change 3.1
